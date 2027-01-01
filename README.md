@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/purvajain-git/LeetCode/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/purvajain-git/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/purvajain-git/LeetCode/tree/master/0063-unique-paths-ii) |
+| [0068-text-justification](https://github.com/purvajain-git/LeetCode/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/purvajain-git/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/purvajain-git/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/purvajain-git/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/purvajain-git/LeetCode/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/purvajain-git/LeetCode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/purvajain-git/LeetCode/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/purvajain-git/LeetCode/tree/master/0068-text-justification) |
 | [0125-valid-palindrome](https://github.com/purvajain-git/LeetCode/tree/master/0125-valid-palindrome) |
 | [0171-excel-sheet-column-number](https://github.com/purvajain-git/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0409-longest-palindrome](https://github.com/purvajain-git/LeetCode/tree/master/0409-longest-palindrome) |
@@ -262,4 +264,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/purvajain-git/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/purvajain-git/LeetCode/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/purvajain-git/LeetCode/tree/master/0068-text-justification) |
 <!---LeetCode Topics End-->
