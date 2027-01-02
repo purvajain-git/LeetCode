@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/purvajain-git/LeetCode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/purvajain-git/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/purvajain-git/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/purvajain-git/LeetCode/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/purvajain-git/LeetCode/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/purvajain-git/LeetCode/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/purvajain-git/LeetCode/tree/master/0059-spiral-matrix-ii) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/purvajain-git/LeetCode/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/purvajain-git/LeetCode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/purvajain-git/LeetCode/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/purvajain-git/LeetCode/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/purvajain-git/LeetCode/tree/master/0077-combinations) |
 | [0095-unique-binary-search-trees-ii](https://github.com/purvajain-git/LeetCode/tree/master/0095-unique-binary-search-trees-ii) |
 ## Bracket Sequences
